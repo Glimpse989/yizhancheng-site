@@ -3,31 +3,30 @@
 
 const novelsRaw = [
   {
-    slug: 'limerence',
-    title: 'Limerence',
-    subtitle: '「豆腐丝」· 足球 RPF 同人',
+    slug: 'Christmas Eve',
+    title: 'Christmas Eve',
+    subtitle: '「胡花」· 足球 RPF 同人',
     status: '已完结',
-    words: '7,505 词',
+    words: '4,323 Words',
     updated: '2026-07-01',
     tags: ['同人', 'M/M', '足球 RPF'],
-    rated: 'Mature 分级 · 含成人内容，18+ 再看',
-    author: 'vanyazhou',
+    rated: '无存档警告适用',
+    author: 'Aronon7',
     source: 'Archive of Our Own',
     external: {
-      label: '在 AO3 读全文',
-      href: 'https://archiveofourown.org/works/87731001',
+      label: '在 AO3 登陆后读全文',
+      href: 'https://archiveofourown.org/works/17119016/chapters/96050167#workskin',
     },
     // 还没有配图就留 null，页面会跳过配图块，不放占位图
     art: null,
     artCaption: '',
     summary:
-      '德国队止步之后，罗伊斯给莱万来美国的消息点了个赞。莱万把这一下当成可以重修旧好的信号，拎着行李箱出现在他门口。一篇在洛杉矶超市里把婚求了的小甜文。',
-    excerptNote: '以下为节选片段，全文与后续都在 AO3。',
+      '本尼迪克特.赫韦德斯转会莫斯科火车头后，马茨.胡梅尔斯在那年的圣诞节收到了一个surprise。',
+    excerptNote: '本作品为虚构演绎，请勿上升现实真人。',
     excerpt: [
-      '「头发剪得可不好看。」莱万许久后才想出这样一句开场白，有了这句话，他顺势摸了摸罗伊斯的头发，「像仙人掌。」',
-      '罗伊斯心里一阵不爽，与他分开些距离，一巴掌拍向他的手：「少管我，你也没好看到哪里去。」',
-      '还真像带刺的仙人掌。',
-      '「我当然不好看，我老了，马尔科，我都快四十岁了。」莱万感叹似的叹口气，没有说好久不见，没有说我很想你，他收回环绕在罗伊斯身边的手臂，「还不知道能再踢多久，我有预感这或许是足球生涯最后阶段，但我很开心，这段时光在开头和末尾都有你的参与。」',
+      '胡梅尔斯手指在发送图标上犹豫了一下，还是将对话框内的字母一一删除了。',
+      '看着屏幕上两人少年时的合影渐渐地暗下去，他轻声笑了笑',
+      '「圣诞快乐，贝尼。」胡梅尔斯抱着礼物盒，隔着围巾呼出一团白气，然后站在台阶上，看着纷纷扬扬飘起的大雪淹没他来时的路。',
     ],
   },
 ];
