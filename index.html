@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>一盏橙 · 画没画完，字也没写完</title>
+    <meta
+      name="description"
+      content="一盏橙的个人站：画和字放在一起，一边是数位板与铅笔的作品集，一边是小说和创作日志，还有一面可以随手留言的墙。"
+    />
+    <meta name="theme-color" content="#f8f3e9" />
+    <script>
+      try {
+        var t = localStorage.getItem('manman:theme');
+        if (t === 'blue') t = 'lilac';
+        if (t === 'lilac') {
+          document.documentElement.dataset.theme = 'lilac';
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#f4f0f7');
+        }
+      } catch (e) {}
+    </script>
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="/" />
+
+    <meta property="og:site_name" content="一盏橙" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="一盏橙 · 画没画完，字也没写完" />
+    <meta
+      property="og:description"
+      content="一个人的画与字：作品集、小说集、创作日志，以及每一张画背后的手记。"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width: 680px; margin: 48px auto; padding: 0 20px; font-family: sans-serif; line-height: 1.8; color: #2a2521">
+        <h1>一盏橙 · 画没画完，字也没写完</h1>
+        <p>
+          一个人的画与字：数位板绘画与铅笔素描，按色彩、造型、构图和日常打卡分四类练着，还有小说集与创作日志。
+          画没画完，字也没写完。
+        </p>
+        <p>本站需要开启 JavaScript 才能浏览完整内容，包括作品集、小说集、创作日志与留言墙。</p>
+        <ul>
+          <li>作品集：/gallery</li>
+          <li>小说集：/writing</li>
+          <li>创作日志：/journal</li>
+          <li>关于我：/about</li>
+          <li>交流留言：/community</li>
+          <li>约稿与合作：/contact</li>
+        </ul>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

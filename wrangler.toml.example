@@ -1,0 +1,14 @@
+# 复制为 wrangler.toml，把 database_id 换成真的（wrangler d1 create 的返回值）。
+# database_id 不是密钥，可以提交进仓库；STUDIO_PASSWORD / SESSION_SECRET 必须走 Secret。
+name = "yizhancheng"
+pages_build_output_dir = "dist"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "yizhancheng-db"
+database_id = "把 wrangler d1 create 返回的 database_id 粘到这里"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "yizhancheng-images"
